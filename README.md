@@ -259,10 +259,4 @@ git checkout integration/bayan-bank
 git pull origin integration/bayan-bank
 ```
 
-## Contributors
 
-Developed collaboratively as an academic software project. Add the project members' names and assigned responsibilities here.
-
-## License
-
-This repository is an academic/demo project. Add the applicable license and usage terms before redistributing it publicly.
